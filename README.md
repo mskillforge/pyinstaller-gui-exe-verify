@@ -15,7 +15,11 @@ PyInstaller GUI builds fail differently from console apps: with `console=False` 
 
 ## Install
 
-Copy the `pyinstaller-gui-exe-verify/` folder into your agent's skills directory:
+```bash
+npx skills add mskillforge/pyinstaller-gui-exe-verify
+```
+
+Or copy the `pyinstaller-gui-exe-verify/` folder into your agent's skills directory:
 
 - Claude Code / OpenCode: `~/.claude/skills/` (project: `.claude/skills/`)
 - Codex CLI and other agents: your agent's skills folder
@@ -27,6 +31,12 @@ Just ask your agent:
 > "The exe you just built — verify it actually launches before shipping"
 > "Customers say the packaged app flashes and closes, find out why"
 > "Build with PyInstaller and prove it boots"
+
+## Buy & Support
+
+Free and open source. If this skill catches even one silent startup crash before your customers do, it paid for itself:
+
+**[Get PyInstaller GUI Exe Doctor — $9](https://ko-fi.com/s/850829a761)** · or all 3 engineering skills in the **[Bundle — $29](https://ko-fi.com/s/b59be60d0c)** (save $4 vs buying separately).
 
 ## License
 
